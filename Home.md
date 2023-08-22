@@ -8,7 +8,7 @@
     - [Using PocketTRC20 as a Python module](#using-pockettrc20-as-a-console-program)
 
 ## Installation
-*Note: you need to have Python 3.x installed in your system first.*
+*Note: you need to have Python 3.x to be installed in your system first.*
 
 As PocketTRC20 is available on PyPI, you can install it using this command:
 
