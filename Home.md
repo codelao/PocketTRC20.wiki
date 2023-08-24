@@ -1,6 +1,6 @@
 # Welcome to PocketTRC20's wiki!
 <p>
-  <img src="https://github.com/codelao/PocketTRC20/blob/main/Images/banner.png" width="50%">
+  <img src="https://github.com/codelao/PocketTRC20/blob/main/Images/ptrc20-banner.png" width="25%">
 </p>
 
 
