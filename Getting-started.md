@@ -1,4 +1,4 @@
-## Using PocketTRC20 as a CLI
+## Using PocketTRC20 as a CLI app
 `ptrc20` **has 2 options:**
 - --hash
 - --info
