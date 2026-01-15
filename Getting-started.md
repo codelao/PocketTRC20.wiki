@@ -10,9 +10,9 @@ You should replace '*transaction_hash_here*' with a real TRC20 transaction hash.
 
 **Here're some examples of how it works:**<br>
 <p>
-  <img src="https://github.com/codelao/PocketTRC20/blob/main/Images/ptrc20-details1.png" width="50%">
-  <img src="https://github.com/codelao/PocketTRC20/blob/main/Images/ptrc20-details2.png" width="50%">
-  <img src="https://github.com/codelao/PocketTRC20/blob/main/Images/ptrc20-info.png" width="50%">
+  <img src="https://i.imgur.com/YAhEr40.png" width="50%">
+  <img src="https://i.imgur.com/sRk1Sgl.png" width="50%">
+  <img src="https://i.imgur.com/PvPggtp.png" width="50%">
 </p>
 
 
