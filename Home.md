@@ -1,6 +1,6 @@
 # Welcome to PocketTRC20's wiki!
 <p>
-  <img src="https://i.imgur.com/HieMpy9.png" width="35%">
+  <img src="https://i.imgur.com/9vG30rv.png" width="40%">
 </p>
 
 
